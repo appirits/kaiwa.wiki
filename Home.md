@@ -1,4 +1,4 @@
 # Kaiwa -- in-house chat application
 
 pages
-* [[設計][design]]
+* [[設計|design]]
