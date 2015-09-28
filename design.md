@@ -20,13 +20,13 @@
 * コードハイライト
 * MarkDown記法
 
-![機能概要](images/IMG_1381.jpg)
+[機能概要のホワイトボード](images/IMG_1381.jpg)
 
 ## DB設計
 
 ![テーブル関連図](blockdiag/db-design.png)
 
-![DB設計](images/IMG_1382.jpg)
+[DB設計のホワイトボード](images/IMG_1382.jpg)
 
 ## 通信設計
 
