@@ -1,0 +1,7 @@
+blockdiag {
+  rooms  [label = "会議室\nrooms\n--------\n名前 name\nメモ memo", height = 100, width = 150, fontsize = 14, description = "rooms"]
+  room_members  [label = "メンバーシップ\nroom_members\n--------\n権限 rwa\n状態 status", height = 100, width = 150, fontsize = 14, stacked, description = "room_members"]
+  users  [label = "ユーザー\nusers\n--------\n名前 name\nメールアドレス email", height = 100, width = 150, fontsize = 14, description = "users"]
+  rooms <- room_members  [label = "1 : N"]
+  room_members -> users [label = "N : 1"]
+}
