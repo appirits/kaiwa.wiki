@@ -20,7 +20,7 @@
 * コードハイライト
 * MarkDown記法
 
-[機能概要のホワイトボード](images/IMG_1381.jpg)
+→[機能概要のホワイトボード](images/IMG_1381.jpg)
 
 ## DB設計
 
@@ -31,8 +31,10 @@
  * 1発言1行
  * Tab区切りで　発言者[TAB]日時[TAB]発言内容
 
-[DB設計のホワイトボード](images/IMG_1382.jpg)
+→[DB設計のホワイトボード](images/IMG_1382.jpg)
 
 ## 通信設計
 
-![通信設計](images/IMG_1383.jpg)
+![チャットの通信シーケンス案](blockdiag/comm-design.png)
+
+→[通信設計のホワイトボード](images/IMG_1383.jpg)
