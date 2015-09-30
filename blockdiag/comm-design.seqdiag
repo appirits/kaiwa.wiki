@@ -1,0 +1,10 @@
+seqdiag {
+  A [label = "チャットサーバー"]
+  B [label = "クライアント"]
+  A -> B [label = "招待"]
+  A <- B [label = "入室"]
+  A => B [label = "入退室通知（メンバー一覧）"]
+  A => B [label = "過去ログ配信"]
+  A <- B [label = "発言"]
+  A -> B [label = "発言配信（ユーザー、日時、内容）"]
+}

@@ -1,14 +1,20 @@
-CMD = /Users/shimada/.python/2.7.5/site-packages/blockdiag
+BCMD = /Users/shimada/.python/2.7.5/site-packages/blockdiag
+SCMD = /Users/shimada/.python/2.7.5/site-packages/seqdiag
 OPT = -f '/Users/shimada/Library/Fonts/ipagp.ttf'
 
-.blockdiag.png:
-	$(CMD) $(OPT) $< -o $@ 
+.SUFFIXES:
+.SUFFIXES: .blockdiag .seqdiag .png
+.blockdiag.png :
+	$(BCMD) $(OPT) $< -o $@ 
+.seqdiag.png :
+	$(SCMD) $(OPT) $< -o $@ 
 
-sourcefiles=$(wildcard *.blockdiag)
-distfiles=$(sourcefiles:.blockdiag=.png)
+bsource=$(wildcard *.blockdiag)
+bdist=$(bsource:.blockdiag=.png)
+
+ssource=$(wildcard *.seqdiag)
+sdist=$(ssource:.seqdiag=.png)
 
 .PHONY: all
-	all: $(distfiles)
+all: $(bdist) $(sdist)
 
-db-design.png: db-design.blockdiag
-	$(CMD) $(OPT) db-design.blockdiag -o $@ 
